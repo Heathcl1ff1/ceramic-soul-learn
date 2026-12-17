@@ -9,6 +9,21 @@
     
 }
 
+.btn__send {
+    @include button;
+    width: 220px;
+    height: 40px;
+    font-size: 16px;
+    &:focus {
+        outline: 1px solid $ceramic;
+        border: 1px solid $ceramic;
+    }
+    &:disabled {
+        color: $ui-disabled;
+        border: 1px solid $ui-disabled;
+    }
+}
+
 @media screen and (min-width: 1200px) {
     .btn-default {
         &:hover {
@@ -29,5 +44,16 @@
     .btn-default {
         width: 330px;
         height: 60px;
+    }
+    .btn__send {
+    
+        &:active {
+                outline: 1px solid $ceramic;
+                border: 1px solid $ceramic;
+            }
+        &:hover {
+                color: $ceramic;
+                border: 1px solid $ceramic;
+            }
     }
 }

@@ -8,17 +8,99 @@
     &__img {
         display: none;
     }
+    &__fieldset {
+        border: none;
+        margin: 0;
+        padding: 0;
+    }
+    &__label {
+        display: block;
+        font-size: 14px;
+        font-weight: normal;
+        font-stretch: normal;
+        font-style: normal;
+        line-height: 2;
+        letter-spacing: normal;
+        color: $dark;
+        &:nth-child(2) {
+            margin-top: 8px;
+        }
+    }
+    &__input {
+        width: 100%;
+        height: 48px;
+        padding: 10px 15px;
+        border-radius: 2px;
+        border: 1px solid #e2e1e5;
+        background: #fff;
+        color: $dark;
+        &:focus {
+            border: none;
+            outline: 1px solid $dark;
+        }
+        &::placeholder {
+            color: $ui-disabled;
+            font-size: 14px;
+        }
+        
+    }
+    &__textarea {
+        width: 100%;
+        height: 132px;
+        padding: 10px 15px;
+        color: $dark;
+        border-radius: 2px;
+        border: 1px solid #e2e1e5;
+        background: #fff;
+        resize: none;
+        &:focus {
+            border: none;
+            outline: 1px solid $dark;
+        }
+        
+        &::placeholder {
+            color: $ui-disabled;
+            font-size: 14px;
+        }
+    } 
+    &__check-block {
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+        a {
+            color: #a22dc6;
+            text-decoration: none;
+            margin-left: 2px;
+        }
+    }
+    &__checkbox {
+        
+
+        margin-right: 15px;
+        width: 15px;
+        height: 15px;
+    }
+    &__btn {
+        margin-top: 20px;
+    }
 }
 @media screen and (min-width: 768px) {
     .touch {
         &__wrapper {
             margin-top: 46px;
         }
+        &__input {
+            width: 300px;
+        }
+        &__textarea {
+            width: 300px;
+        }
     }
 }
 
 @media screen and (min-width: 1200px) {
     .touch {
+        
         &__wrapper {
             margin-top: 80px;
         }
@@ -29,18 +111,36 @@
             object-fit: cover;
             box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.25);
         }
+        &__input {
+            &:hover {
+                border: none;
+                outline: 1px solid $dark;
+            }
+        
+        }
+        &__form {
+            margin-left: 40px;
+        }
+
     }
 }
 
 @media screen and (min-width: 1912px) {
     .touch {
         padding-top: 100px;
-
+        
         &__img {
             width: 100%;
-            height: 356px;
+            height: 365px;
         }
-
+        &__form {
+            margin-left: 147px;
+        }
+        &__fieldset {
+            display: flex;
+            justify-content: space-between;
+            gap: 45px;
+        }
     }
 }
 
