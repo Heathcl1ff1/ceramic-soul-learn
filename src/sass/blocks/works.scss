@@ -1,0 +1,14 @@
+.works {
+    padding-top: 60px;
+    &__slider {
+        margin-top: 40px;
+    }
+    .swiper-slide img {
+        width: 100%;
+
+    }
+    .swiper-button-next, .swiper-button-prev {
+        display: none;
+    }
+    
+}
