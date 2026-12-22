@@ -1,0 +1,129 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.footer {
+    padding-top: 50px;
+    background-color: $dark;
+    &__title {
+        font-size: 16px;
+        font-weight: 500;
+        font-stretch: normal;
+        font-style: normal;
+        line-height: normal;
+        letter-spacing: normal;
+        text-align: left;
+        color: $ligth;
+        text-transform: uppercase;
+    }
+    
+    &__label {
+        display: block;
+        margin-top: 40px;
+        font-size: 16px;
+        font-weight: normal;
+        font-stretch: normal;
+        font-style: normal;
+        line-height: normal;
+        letter-spacing: normal;
+        text-align: left;
+        color: $ligth;
+    
+    }
+
+        &__input {
+            width: 293px;
+            height: 32px;
+            margin-top: 40px;
+            border: none;
+            border-bottom: 1px solid $ui-active;
+            background-color: transparent;
+            padding-bottom: 15px;
+            color: $ui-active;
+            font-size: 14px;
+    
+            &::placeholder {
+                color: $ui-active;
+                font-size: 14px;
+            }
+        }
+        &__check-block {
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+        
+                a {
+                    color: #a22dc6;
+                    text-decoration: none;
+                    margin-left: 2px;
+                    }
+                }
+        &__checkbox {
+        
+        
+            margin-right: 15px;
+            width: 15px;
+            height: 15px;
+        }
+        &__btn {
+            margin-top: 20px;
+        }
+        &__links {
+            margin-top: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            column-gap: 66px;
+            row-gap: 40px;
+        }
+        &__nav {
+            margin-top: 40px;
+            ul {
+                display: flex;
+                flex-direction: column;
+                row-gap: 20px;
+                padding: 0;
+                list-style-type: none;
+                a {
+                    font-size: 16px;
+                    font-weight: normal;
+                    font-stretch: normal;
+                    font-style: normal;
+                    line-height: normal;
+                    letter-spacing: normal;
+                    text-decoration: none;
+                    color: $ligth;
+                    &:focus {
+                        border-bottom: 1px solid $ligth;
+                        
+                    }
+                }
+            }
+        }
+        &__social {
+            margin-top: 40px;
+            ul {
+                margin-top: 40px;
+                display: flex;
+                gap: 10px;
+                padding-left: 0;
+                margin: 40px 0 0 0;
+                list-style-type: none;
+                align-items: center;
+                span {
+                    font-size: 24px;
+                    color: #fff;
+                    &::before {
+                        margin: 0;
+                    }
+                }
+
+            }
+        }
+        &__copyright {
+                    margin-top: 40px;
+                    text-align: center;
+                    color: $ligth;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: normal;
+                }
+}
