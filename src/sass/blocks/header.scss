@@ -28,6 +28,7 @@
         display: none;
     }
         &__menu {
+            z-index: 100;
             color-scheme: light;
             padding: 50px 10px;
             position: fixed;
